@@ -1,0 +1,20 @@
+{
+  "cars": [
+    {
+      "id": 1,
+      "title": "BMW M5",
+      "brand": "BMW",
+      "model": "M5",
+      "image": "https://images.unsplash.com/photo-1555215695-3004980ad54e",
+      "price": 2000
+    },
+    {
+      "id": 2,
+      "title": "Mercedes AMG",
+      "brand": "Mercedes",
+      "model": "AMG GT",
+      "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70",
+      "price": 3500
+    }
+  ]
+}

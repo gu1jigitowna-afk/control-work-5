@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cars CRUD</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Luxury Cars</h1>
+
+    <form id="form">
+        <input type="text" id="title" placeholder="Название" required>
+        <input type="text" id="brand" placeholder="Бренд" required>
+        <input type="text" id="model" placeholder="Модель" required>
+        <input type="text" id="image" placeholder="Ссылка на фото" required>
+        <input type="number" id="price" placeholder="Цена" required>
+
+        <button>Добавить</button>
+    </form>
+
+    <div id="cars"></div>
+
+</div>
+
+<script src="./main.js"></script>
+</body>
+</html>
